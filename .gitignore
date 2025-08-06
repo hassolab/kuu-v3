@@ -1,0 +1,62 @@
+
+
+
+
+# Environment variables and secrets
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Dependencies
+node_modules/
+dist/
+
+# Build output
+build/
+.next/
+out/
+
+# Development files
+.DS_Store
+*.log
+*.tgz
+
+# Supabase
+.supabase/
+functions/_shared/cors.ts
+
+# API keys and sensitive files
+**/config/*oauth*.js
+**/config/*api*.js
+**/*secret*.js
+**/*key*.js
+test-*.js
+test-*.html
+validation-summary.md
+
+# Claude Flow generated files
+.claude/settings.local.json
+.mcp.json
+claude-flow.config.json
+.swarm/
+.hive-mind/
+memory/claude-flow-data.json
+memory/sessions/*
+!memory/sessions/README.md
+memory/agents/*
+!memory/agents/README.md
+coordination/memory_bank/*
+coordination/subtasks/*
+coordination/orchestration/*
+*.db
+*.db-journal
+*.db-wal
+*.sqlite
+*.sqlite-journal
+*.sqlite-wal
+claude-flow
+claude-flow.bat
+claude-flow.ps1
+hive-mind-prompt-*.txt

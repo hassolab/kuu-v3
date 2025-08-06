@@ -1,0 +1,92 @@
+
+> vite_react_shadcn_ts@0.0.0 dev
+> vite
+
+
+  VITE v5.4.10  ready in 122 ms
+
+  ➜  Local:   http://localhost:8080/
+  ➜  Network: http://192.168.68.107:8080/
+Browserslist: browsers data (caniuse-lite) is 11 months old. Please run:
+  npx update-browserslist-db@latest
+  Why you should do it regularly: https://github.com/browserslist/update-db#readme
+7:27:49 PM [vite] hmr update /src/pages/AIGeneration.tsx, /src/index.css
+7:27:55 PM [vite] hmr update /src/pages/AIGeneration.tsx, /src/index.css
+7:27:59 PM [vite] hmr update /src/pages/AIGeneration.tsx, /src/index.css
+7:28:05 PM [vite] hmr update /src/pages/AIGeneration.tsx, /src/index.css
+7:28:23 PM [vite] hmr update /src/pages/AIGeneration.tsx, /src/index.css
+7:28:36 PM [vite] hmr update /src/pages/AIGeneration.tsx, /src/index.css
+7:43:16 PM [vite] hmr update /src/pages/AIGeneration.tsx, /src/index.css
+7:43:23 PM [vite] hmr update /src/pages/AIGeneration.tsx, /src/index.css
+7:43:31 PM [vite] hmr update /src/pages/AIGeneration.tsx, /src/index.css
+7:48:26 PM [vite] hmr update /src/pages/AIGeneration.tsx, /src/index.css
+7:48:33 PM [vite] hmr update /src/pages/AIGeneration.tsx, /src/index.css
+7:48:48 PM [vite] hmr update /src/pages/AIGeneration.tsx, /src/index.css
+7:49:04 PM [vite] hmr update /src/pages/ViewBrandSystem.tsx, /src/index.css, /src/pages/CreateBrandSystem.tsx, /src/pages/AnalysisResult.tsx, /src/pages/AnalysisResults.tsx, /src/pages/Dashboard.tsx, /src/pages/BrandSystems.tsx, /src/pages/AIGeneration.tsx, /src/pages/StyleLibrary.tsx, /src/pages/ImageGallery.tsx
+7:49:15 PM [vite] .env.local changed, restarting server...
+7:49:15 PM [vite] server restarted.
+7:49:26 PM [vite] hmr update /src/index.css, /src/pages/CreateBrandSystem.tsx, /src/pages/ViewBrandSystem.tsx, /src/pages/AnalysisResult.tsx, /src/pages/AnalysisResults.tsx, /src/pages/AIGeneration.tsx, /src/pages/Dashboard.tsx, /src/pages/BrandSystems.tsx, /src/pages/StyleLibrary.tsx, /src/pages/ImageGallery.tsx
+7:50:05 PM [vite] page reload test-api.html
+7:50:35 PM [vite] hmr update /src/pages/AIGeneration.tsx, /src/index.css
+7:54:53 PM [vite] hmr update /src/pages/AIGeneration.tsx, /src/index.css
+7:55:07 PM [vite] hmr update /src/index.css, /src/pages/BrandSystems.tsx, /src/pages/CreateBrandSystem.tsx, /src/pages/AIGeneration.tsx
+7:55:16 PM [vite] hmr update /src/index.css, /src/pages/StyleLibrary.tsx, /src/pages/AIGeneration.tsx
+7:57:39 PM [vite] hmr update /src/pages/AIGeneration.tsx, /src/index.css
+8:01:14 PM [vite] hmr update /src/pages/AIGeneration.tsx, /src/index.css
+8:01:32 PM [vite] hmr update /src/pages/AIGeneration.tsx, /src/index.css
+8:02:07 PM [vite] hmr update /src/pages/AIGeneration.tsx, /src/index.css
+8:05:56 PM [vite] hmr update /src/pages/AIGeneration.tsx, /src/index.css
+8:06:05 PM [vite] hmr update /src/pages/AIGeneration.tsx, /src/index.css
+8:06:17 PM [vite] hmr update /src/pages/AIGeneration.tsx, /src/index.css
+8:20:19 PM [vite] hmr update /src/pages/AIGeneration.tsx, /src/index.css
+8:48:56 PM [vite] hmr update /src/pages/AIGeneration.tsx, /src/index.css
+9:02:20 PM [vite] hmr update /src/pages/AIGeneration.tsx, /src/index.css
+9:03:58 PM [vite] hmr update /src/pages/AIGeneration.tsx, /src/index.css
+9:04:06 PM [vite] hmr update /src/pages/AIGeneration.tsx, /src/index.css
+9:10:47 PM [vite] hmr update /src/pages/AIGeneration.tsx, /src/index.css
+9:13:55 PM [vite] hmr update /src/pages/AIGeneration.tsx, /src/index.css
+9:14:01 PM [vite] hmr update /src/pages/AIGeneration.tsx, /src/index.css
+9:14:09 PM [vite] hmr update /src/pages/AIGeneration.tsx, /src/index.css
+9:14:15 PM [vite] hmr update /src/pages/AIGeneration.tsx, /src/index.css
+9:14:21 PM [vite] hmr update /src/pages/AIGeneration.tsx, /src/index.css
+9:21:10 PM [vite] hmr update /src/pages/AIGeneration.tsx, /src/index.css
+9:21:17 PM [vite] hmr update /src/pages/AIGeneration.tsx, /src/index.css
+9:21:30 PM [vite] hmr update /src/pages/AIGeneration.tsx, /src/index.css
+9:21:39 PM [vite] hmr update /src/pages/AIGeneration.tsx, /src/index.css
+9:22:12 PM [vite] hmr update /src/pages/AIGeneration.tsx, /src/index.css
+9:22:48 PM [vite] hmr update /src/index.css, /src/pages/ImageAnalysis.tsx, /src/pages/AnalysisResult.tsx, /src/pages/AIGeneration.tsx
+9:26:14 PM [vite] hmr update /src/pages/AIGeneration.tsx, /src/index.css
+9:26:20 PM [vite] hmr update /src/index.css, /src/pages/ImageAnalysis.tsx, /src/pages/AnalysisResult.tsx, /src/pages/AIGeneration.tsx
+9:26:27 PM [vite] hmr update /src/pages/AIGeneration.tsx, /src/index.css
+9:30:42 PM [vite] hmr update /src/pages/AIGeneration.tsx, /src/index.css
+9:44:00 PM [vite] hmr update /src/index.css, /src/pages/ImageAnalysis.tsx, /src/pages/AnalysisResult.tsx, /src/pages/AIGeneration.tsx
+9:44:08 PM [vite] hmr update /src/pages/AIGeneration.tsx, /src/index.css
+9:59:31 PM [vite] .env.local changed, restarting server...
+9:59:31 PM [vite] server restarted.
+9:59:48 PM [vite] hmr update /src/index.css, /src/pages/AIGeneration.tsx, /src/pages/ImageAnalysis.tsx, /src/pages/AnalysisResult.tsx
+10:16:18 PM [vite] hmr update /src/pages/AIGeneration.tsx, /src/index.css
+10:16:43 PM [vite] hmr update /src/pages/AIGeneration.tsx, /src/index.css
+10:16:56 PM [vite] hmr update /src/pages/AIGeneration.tsx, /src/index.css
+11:02:56 PM [vite] hmr update /src/index.css, /src/pages/AIGeneration.tsx, /src/pages/ImageAnalysis.tsx, /src/pages/AnalysisResult.tsx
+11:17:40 PM [vite] hmr update /src/pages/AIGeneration.tsx, /src/index.css
+8:11:06 AM [vite] hmr update /src/index.css, /src/pages/AIGeneration.tsx, /src/pages/ImageAnalysis.tsx, /src/pages/AnalysisResult.tsx
+8:12:53 AM [vite] hmr update /src/pages/AIGeneration.tsx, /src/index.css
+8:59:44 AM [vite] hmr update /src/pages/AIGeneration.tsx, /src/index.css
+8:59:57 AM [vite] hmr update /src/pages/AIGeneration.tsx, /src/index.css
+9:12:30 AM [vite] hmr update /src/pages/AIGeneration.tsx, /src/index.css
+9:20:16 AM [vite] hmr update /src/pages/AIGeneration.tsx, /src/index.css
+9:20:43 AM [vite] hmr update /src/pages/AIGeneration.tsx, /src/index.css
+9:20:52 AM [vite] hmr update /src/pages/AIGeneration.tsx, /src/index.css
+9:21:05 AM [vite] hmr update /src/pages/AIGeneration.tsx, /src/index.css
+9:32:55 AM [vite] hmr update /src/pages/AIGeneration.tsx, /src/index.css
+9:33:05 AM [vite] hmr update /src/pages/AIGeneration.tsx, /src/index.css
+9:40:08 AM [vite] hmr update /src/pages/AIGeneration.tsx, /src/index.css
+9:40:18 AM [vite] hmr update /src/pages/AIGeneration.tsx, /src/index.css
+11:01:30 AM [vite] hmr update /src/pages/ImageGallery.tsx, /src/index.css
+11:02:02 AM [vite] hmr update /src/pages/StyleLibrary.tsx, /src/index.css
+11:02:11 AM [vite] hmr update /src/pages/Dashboard.tsx, /src/index.css
+11:02:35 AM [vite] page reload src/pages/GenerationResult.tsx
+11:02:52 AM [vite] hmr update /src/pages/AnalysisResults.tsx, /src/index.css
+11:05:25 AM [vite] page reload index.html
+11:05:34 AM [vite] page reload index.html
+12:00:33 PM [vite] hmr update /src/pages/AdminConfig.tsx, /src/index.css

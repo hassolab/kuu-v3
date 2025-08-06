@@ -1,0 +1,190 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Kuu brand design system - Dark-first
+All colors MUST be HSL.
+Palette: #001f61, #002b7e, #6680b3, #ccccff, #e6e6fa
+*/
+
+@layer base {
+  :root {
+    /* Dark theme base colors - Kuu palette: #192338, #1e2e4f, #31487a, #8fb3e2, #d9e1f1 */
+    --background: 223 35% 16%;   /* #192338 */
+    --foreground: 217 42% 89%;   /* #d9e1f1 */
+
+    --card: 223 42% 21%;         /* #1e2e4f */
+    --card-foreground: 217 42% 89%;
+
+    --popover: 223 42% 21%;
+    --popover-foreground: 217 42% 89%;
+
+    /* Kuu brand blue gradient system */
+    --primary: 218 42% 33%;      /* #31487a */
+    --primary-foreground: 217 42% 89%;
+    --primary-hover: 218 42% 38%;
+    --primary-glow: 213 62% 72%; /* #8fb3e2 */
+
+    --secondary: 223 42% 21%;    /* #1e2e4f */
+    --secondary-foreground: 217 42% 89%;
+
+    --muted: 223 35% 18%;
+    --muted-foreground: 217 42% 80%;
+
+    --accent: 213 62% 72%;       /* #8fb3e2 */
+    --accent-foreground: 223 35% 16%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 217 42% 89%;
+
+    --border: 223 35% 18%;
+    --input: 223 35% 18%;
+    --ring: 218 42% 33%;
+
+    /* Glass and surface colors - Kuu theme */
+    --glass: 223 42% 21% / 0.8;
+    --glass-border: 217 42% 89% / 0.1;
+    --surface: 223 35% 18%;
+    --surface-hover: 223 42% 21%;
+
+    /* Success colors */
+    --success: 142 76% 36%;
+    --success-foreground: 217 42% 89%;
+
+    /* Warning colors */
+    --warning: 38 92% 50%;
+    --warning-foreground: 223 35% 16%;
+
+    /* Gradients - Kuu brand using #1e2e4f and #31487a */
+    --gradient-primary: linear-gradient(135deg, hsl(223 42% 21%), hsl(218 42% 33%));
+    --gradient-surface: linear-gradient(135deg, hsl(223 35% 16%), hsl(223 42% 21%));
+    --gradient-glow: linear-gradient(135deg, hsl(218 42% 33% / 0.2), hsl(213 62% 72% / 0.1));
+
+    /* Shadows and effects - Kuu theme */
+    --shadow-primary: 0 8px 32px hsl(218 42% 33% / 0.3);
+    --shadow-glass: 0 8px 32px hsl(223 35% 16% / 0.4);
+    --shadow-surface: 0 4px 16px hsl(223 35% 16% / 0.5);
+
+    /* Animation */
+    --transition-smooth: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    --transition-bounce: all 0.4s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+
+    --radius: 0.75rem;
+
+    --sidebar-background: 0 0% 98%;
+
+    --sidebar-foreground: 240 5.3% 26.1%;
+
+    --sidebar-primary: 240 5.9% 10%;
+
+    --sidebar-primary-foreground: 0 0% 98%;
+
+    --sidebar-accent: 240 4.8% 95.9%;
+
+    --sidebar-accent-foreground: 240 5.9% 10%;
+
+    --sidebar-border: 220 13% 91%;
+
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+
+  .dark {
+    --background: 222.2 84% 4.9%;
+    --foreground: 210 40% 98%;
+
+    --card: 222.2 84% 4.9%;
+    --card-foreground: 210 40% 98%;
+
+    --popover: 222.2 84% 4.9%;
+    --popover-foreground: 210 40% 98%;
+
+    --primary: 210 40% 98%;
+    --primary-foreground: 222.2 47.4% 11.2%;
+
+    --secondary: 217.2 32.6% 17.5%;
+    --secondary-foreground: 210 40% 98%;
+
+    --muted: 217.2 32.6% 17.5%;
+    --muted-foreground: 215 20.2% 65.1%;
+
+    --accent: 217.2 32.6% 17.5%;
+    --accent-foreground: 210 40% 98%;
+
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 217.2 32.6% 17.5%;
+    --input: 217.2 32.6% 17.5%;
+    --ring: 212.7 26.8% 83.9%;
+    --sidebar-background: 240 5.9% 10%;
+    --sidebar-foreground: 240 4.8% 95.9%;
+    --sidebar-primary: 224.3 76.3% 48%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 240 3.7% 15.9%;
+    --sidebar-accent-foreground: 240 4.8% 95.9%;
+    --sidebar-border: 240 3.7% 15.9%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+}
+
+@layer utilities {
+  .animate-fade-in {
+    animation: fadeIn 0.5s ease-in-out;
+  }
+
+  .transition-smooth {
+    transition: var(--transition-smooth);
+  }
+
+  .transition-bounce {
+    transition: var(--transition-bounce);
+  }
+
+  .text-responsive {
+    @apply text-sm sm:text-base md:text-lg;
+  }
+
+  .container-responsive {
+    @apply px-4 sm:px-6 md:px-8 lg:px-12;
+  }
+
+  .grid-responsive {
+    @apply grid gap-4 sm:gap-6;
+  }
+
+  .glass {
+    background: var(--glass);
+    border: 1px solid hsl(var(--glass-border));
+    backdrop-filter: blur(8px);
+  }
+
+  .scrollbar-hide {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+
+  .scrollbar-hide::-webkit-scrollbar {
+    display: none;
+  }
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
